@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scale Your Business. Keep Your ERP. | The B2B Distributor Playbook | JAST Media</title>
+<meta name="description" content="The B2B distributor playbook: 5 strategies to sell smarter, get found and scale online, from the agency that's connected 200+ distributors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1933;--cyan:#08AEEA;--ink:#334155;--mute:#64748B;--line:#DCE3EA}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;color:var(--navy);background:#fff;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 1px 0 #EEF1F5}
+.hdr .wrap{display:flex;align-items:center;height:80px;gap:28px;max-width:1440px}
+.hdr .logo img{height:46px;width:auto;display:block}
+.nav{display:flex;gap:30px;margin:0 auto;font-family:Poppins,Arial,sans-serif;font-size:14px;font-weight:500}
+.nav a{text-decoration:none;display:flex;align-items:center;gap:6px}
+.nav a::after{content:"";width:6px;height:6px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.tel{font-family:Poppins,Arial,sans-serif;font-size:14px;font-weight:500;text-decoration:none;white-space:nowrap}
+.flags{display:flex;gap:8px}.flags img{width:28px;height:21px;display:block;border-radius:2px}
+.srch{width:18px;height:18px;border:2px solid var(--navy);border-radius:50%;position:relative;flex:none}
+.srch::after{content:"";position:absolute;width:7px;height:2px;background:var(--navy);right:-6px;bottom:-3px;transform:rotate(45deg)}
+.demo{background:var(--cyan);color:#fff;text-decoration:none;border-radius:999px;padding:11px 28px;font-family:Poppins,Arial,sans-serif;font-size:14px;font-weight:600;white-space:nowrap}
+.burger{display:none;width:26px;height:18px;flex-direction:column;justify-content:space-between;margin-left:auto;background:none;border:0;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--navy);border-radius:2px}
+
+/* ---------- hero ---------- */
+.hero{padding:110px 0 120px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,626px) 360px;justify-content:space-between;align-items:center;gap:60px}
+.kick{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--cyan)}
+h1{font-size:54px;font-weight:900;letter-spacing:-2px;line-height:1.02;margin-top:14px}
+h1 span{color:var(--cyan)}
+.lede{font-size:18px;line-height:1.65;color:var(--ink);margin-top:22px}
+.lede b{color:var(--navy)}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:30px;border-top:2px solid var(--line);border-bottom:2px solid var(--line);padding:28px 0;margin-top:34px}
+.details small{display:block;font-size:11px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--cyan)}
+.details strong{display:block;font-size:15px;font-weight:600;margin-top:8px}
+.details p{font-size:14px;color:var(--mute);margin-top:2px;line-height:1.45}
+.dl{display:inline-flex;align-items:center;gap:14px;margin-top:34px;background:var(--navy);border:2px solid var(--navy);color:#fff;text-decoration:none;padding:16px 26px;font-size:15px;font-weight:700;transition:.2s}
+.dl:hover{background:#fff;color:var(--navy)}
+.dl i{font-style:normal;font-size:20px;line-height:1;transition:transform .2s}
+.dl:hover i{transform:translateX(4px)}
+
+/* PDF card */
+.pdf{position:relative;width:360px;height:455px;background:#fff;border:2px solid #E8EDF2;box-shadow:18px 22px 35px rgba(15,23,42,.16);padding:44px 30px 30px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none}
+.pdf::before,.pdf::after{content:"";position:absolute;top:-40px;width:46px;height:172px;transform:skewX(-14deg)}
+.pdf::before{right:52px;background:var(--cyan)}
+.pdf::after{right:-6px;width:62px;background:var(--navy)}
+.pdf .tags{display:flex;gap:12px;font-size:7px;font-weight:600;letter-spacing:1px;text-transform:uppercase;position:relative;z-index:1}
+.pdf .tags span:first-child{color:var(--cyan)}
+.pdf .tags span:last-child{color:var(--mute)}
+.pdf h2{font-size:31px;font-weight:800;letter-spacing:-1px;line-height:1.05;margin-top:70px;max-width:205px;position:relative;z-index:1}
+.pdf h2 em{font-style:normal;color:var(--cyan)}
+.pdf p{font-size:13px;line-height:1.55;color:#536273;margin-top:14px;max-width:255px}
+.pdf .cal{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;margin-top:14px}
+.pdf .cal svg{width:18px;height:18px;stroke:var(--cyan)}
+.pdf .ft{margin-top:auto;border-top:1px solid #E2E8F0;padding-top:14px;display:flex;justify-content:flex-end}
+.pdf .ft img{height:18px}
+
+/* avatar divider */
+.av{display:flex;align-items:center;gap:0;margin:0 auto 54px;max-width:1180px;padding:0 32px}
+.av::before,.av::after{content:"";flex:1;height:3px;background:var(--cyan)}
+.av span{flex:none;width:168px;height:168px;border-radius:50%;border:4px solid var(--cyan);padding:6px;background:#fff;margin:0 -2px}
+.av img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
+.who{display:flex;align-items:center;gap:12px}
+.who img{width:44px;height:44px;border-radius:50%;border:2px solid var(--cyan);object-fit:cover;flex:none}
+
+/* ---------- strategy / carousel ---------- */
+.strat{padding:10px 0 90px}
+.strat h3{font-family:Poppins,Arial,sans-serif;font-size:32px;font-weight:700;line-height:1.15;text-transform:uppercase;color:#3A3A3A}
+.strat h3 span{display:block;font-weight:400}
+.strat h3 b{font-weight:400;color:var(--cyan)}
+.strat .intro{font-family:Poppins,Arial,sans-serif;font-size:14px;font-weight:500;line-height:1.6;color:#222;margin-top:22px;max-width:900px}
+.car{position:relative;margin-top:30px}
+.track{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.post{position:relative;flex:0 0 50%;height:300px;scroll-snap-align:start;overflow:hidden;background:#DDE5EE;text-decoration:none;color:#fff;border-right:2px solid #fff}
+.post img{position:absolute;inset:18px 18px 70px;width:calc(100% - 36px);height:calc(100% - 88px);object-fit:contain;transition:transform .5s}
+.post:hover img{transform:scale(1.05)}
+.post::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,51,0) 25%,rgba(10,25,51,.88) 82%)}
+.post .tx{position:absolute;left:26px;right:26px;bottom:22px;z-index:1}
+.post .client{font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--cyan)}
+.post .t{font-family:Poppins,Arial,sans-serif;font-size:21px;font-weight:700;line-height:1.25;margin-top:4px}
+.post .m{display:flex;align-items:center;gap:6px;font-family:Poppins,Arial,sans-serif;font-size:12px;font-weight:600;margin-top:8px;opacity:.95}
+.post .m svg{width:12px;height:12px;stroke:#fff}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:#fff;box-shadow:0 6px 18px rgba(10,25,51,.2);cursor:pointer;z-index:2;font-size:20px;color:var(--navy)}
+.arr.l{left:-22px}.arr.r{right:-22px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:18px}
+.dots button{width:8px;height:8px;border-radius:50%;border:0;background:#CBD5E1;cursor:pointer;padding:0}
+.dots button.on{background:var(--cyan);width:22px;border-radius:6px}
+
+/* ---------- footer ---------- */
+.foot{background:#000;color:#fff;border-top:6px solid var(--cyan);font-family:Poppins,Arial,sans-serif;padding:56px 0 40px}
+.foot .grid{display:grid;grid-template-columns:1.15fr 1fr 1fr 1fr;gap:40px}
+.foot .logo img{height:40px;width:auto}
+.foot .phone{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:500;margin-top:30px;text-decoration:none}
+.foot .phone svg{width:20px;height:20px;fill:var(--cyan)}
+.foot .hrs{font-size:13px;font-weight:700;line-height:1.5;margin-top:14px}
+.foot .soc{display:flex;gap:18px;margin-top:16px}
+.foot .soc a{width:16px;height:16px}
+.foot .soc svg{width:16px;height:16px;fill:var(--cyan)}
+.foot address{font-style:normal;font-size:12px;font-weight:700;line-height:1.55;margin-top:20px}
+.foot address+address{border-top:1px solid #444;padding-top:20px}
+.foot h5{font-size:17px;font-weight:400;text-transform:uppercase;letter-spacing:.02em;padding-bottom:8px;position:relative;margin-bottom:16px}
+.foot h5::after{content:"";position:absolute;left:0;bottom:0;width:36px;height:3px;background:var(--cyan)}
+.foot ul{list-style:none;font-size:12px;font-weight:600;line-height:1.9}
+.foot ul ul{border-left:2px solid #fff;padding-left:8px;margin:2px 0 8px}
+.foot ul a{color:var(--cyan);text-decoration:none}
+.foot ul li.w>span{color:#fff}
+.foot .btn{display:block;text-align:center;background:var(--cyan);color:#fff;text-decoration:none;border-radius:999px;padding:9px 0;font-size:12px;font-weight:700;margin-top:10px}
+.foot .btn:first-of-type{margin-top:22px}
+.foot .bot{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid #555;margin-top:46px;padding-top:26px;font-size:11px;font-weight:600}
+.foot .bot a{color:var(--cyan);text-decoration:none}
+.foot .bot .pw{display:flex;align-items:center;gap:8px}
+.foot .bot .pw img{height:14px}
+
+/* ---------- tablet ---------- */
+@media (max-width:1100px){
+  .nav,.tel,.srch,.flags{display:none}
+  .burger{display:flex}
+  .hero .wrap{grid-template-columns:1fr 320px;gap:40px}
+  .pdf{width:320px;height:410px}
+  .pdf h2{font-size:27px;margin-top:80px}
+  .foot .grid{grid-template-columns:1fr 1fr}
+}
+/* ---------- mobile ---------- */
+@media (max-width:720px){
+  .wrap{padding:0 20px}
+  .hdr .wrap{height:64px;gap:14px}
+  .hdr .logo img{height:32px}
+  .demo{padding:9px 16px;font-size:12px}
+  .burger{margin-left:0}
+  .hero{padding:48px 0 64px}
+  .hero .wrap{grid-template-columns:1fr;gap:44px}
+  h1{font-size:38px;letter-spacing:-1.2px}
+  .lede{font-size:16px}
+  .details{grid-template-columns:1fr;gap:18px;padding:22px 0}
+  .dl{width:100%;justify-content:center}
+  .pdf{margin:0 auto;width:100%;max-width:330px;height:420px}
+  .strat h3{font-size:24px}
+  .av{padding:0 20px;margin-bottom:40px}
+  .av span{width:128px;height:128px}
+  .post{flex-basis:88%;height:290px}
+  .post .t{font-size:18px}
+  .arr{display:none}
+  .foot .grid{grid-template-columns:1fr;gap:34px}
+  .foot .bot{flex-direction:column;align-items:flex-start}
+}
+
+/* ---------- inside this playbook ---------- */
+.toc{background:#111A36;color:#fff;padding:80px 0 84px}
+.toc h2{font-size:64px;font-weight:900;line-height:1;text-transform:uppercase;letter-spacing:-1px;max-width:560px}
+.toc .sub{font-size:19px;line-height:1.5;color:#D5DCE8;margin-top:26px;max-width:640px}
+.toc ul{list-style:none;margin-top:40px}
+.toc li a{display:flex;align-items:baseline;gap:14px;padding:16px 0;border-bottom:1px solid #26304F;text-decoration:none}
+.toc li i{font-style:normal;color:var(--cyan);width:50px;flex:none;font-size:20px}
+.toc li b{font-size:19px;font-weight:700;white-space:nowrap}
+.toc li .pt b{color:#5AB4F0}
+.toc li a.pt b{color:#5AB4F0}
+.toc li span{font-size:16px;color:#B8C2D3;flex:1}
+.toc li em{font-style:normal;font-weight:700;color:#B8C2D3;font-size:18px}
+.toc li a:hover b{text-decoration:underline}
+.toc .tb{display:flex;align-items:center;gap:56px;margin-top:40px}
+.toc .st{display:flex;align-items:center;gap:22px}
+.toc .st strong{font-size:72px;font-weight:900;color:#5AB4F0;line-height:1}
+.toc .st span{font-size:17px;line-height:1.35}
+.toc .go{margin-left:auto;background:#5AB4F0;color:#fff;text-decoration:none;font-weight:700;font-size:19px;padding:24px 60px;border-radius:999px;white-space:nowrap}
+@media (max-width:720px){
+  .toc{padding:56px 0 60px}
+  .toc h2{font-size:40px}
+  .toc .sub{font-size:16px}
+  .toc li a{flex-wrap:wrap;gap:4px 10px;padding:14px 0}
+  .toc li i{width:auto;font-size:16px}
+  .toc li b{font-size:16px;white-space:normal;flex:1}
+  .toc li span{order:4;flex-basis:100%;font-size:14px;padding-left:26px}
+  .toc li em{font-size:15px}
+  .toc .tb{flex-wrap:wrap;gap:24px 32px}
+  .toc .st strong{font-size:52px}
+  .toc .st span{font-size:14px}
+  .toc .go{margin-left:0;width:100%;text-align:center;padding:18px 20px;font-size:17px}
+}
+
+/* ---------- meet tiffany + calendly ---------- */
+.meet{background:#F1F6FA;padding:90px 0}
+.meet .wrap{display:grid;grid-template-columns:1fr 460px;gap:44px;align-items:start}
+.mt-l{display:grid;grid-template-columns:210px 1fr;gap:30px;align-items:start}
+.meet .ph{position:relative;padding:0 14px 14px 0}
+.meet .ph::before{content:"";position:absolute;left:16px;top:16px;right:0;bottom:0;background:var(--cyan);border-radius:8px}
+.meet .ph img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:8px}
+.mt-tx small{display:block;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#007FC0}
+.mt-tx h2{font-size:44px;font-weight:800;letter-spacing:-1px;line-height:1.05;margin-top:12px}
+.mt-tx .role{font-size:14px;font-weight:700;color:#007FC0;line-height:1.5;margin-top:14px}
+.mt-tx p{font-size:15px;line-height:1.7;color:#334155;margin-top:16px}
+.mt-tx .role+p{margin-top:20px}
+.lin{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:14px;font-weight:700;color:#007FC0;text-decoration:none}
+.lin span{width:20px;height:20px;border-radius:3px;background:#0A66C2;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center}
+.cal-card{background:#fff;border-top:4px solid var(--cyan);border-radius:10px;box-shadow:0 10px 30px rgba(15,23,42,.08);padding:26px 22px 18px}
+.cal-card h3{font-size:22px;font-weight:800}
+.cal-card>p{font-size:13px;color:#475569;margin-top:8px;line-height:1.5}
+.cal-card iframe{display:block;width:100%;height:640px;border:0;margin-top:10px}
+.cal-card .fb{font-size:12px;margin-top:8px}
+.cal-card .fb a{color:#007FC0}
+@media (max-width:1100px){
+  .meet .wrap{grid-template-columns:1fr}
+  .cal-card{max-width:620px}
+}
+@media (max-width:720px){
+  .meet{padding:60px 0}
+  .mt-l{grid-template-columns:1fr;gap:26px}
+  .meet .ph{max-width:300px}
+  .mt-tx h2{font-size:34px}
+  .cal-card{padding:22px 14px 14px}
+  .cal-card iframe{height:700px}
+}
+.lede .sub{display:block;color:var(--cyan);font-weight:600;margin-bottom:8px}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+ <div class="wrap">
+  <a class="logo" href="https://www.jastmedia.com/"><img src="assets/logos/jast-media-logo.webp" alt="JAST Media"></a>
+  <nav class="nav">
+   <a href="https://www.jastmedia.com/distributors/">Who We Serve</a>
+   <a href="https://www.jastmedia.com/websites/ecommerce/">What We Build</a>
+   <a href="https://www.jastmedia.com/case-studies/">Results &amp; Case Studies</a>
+   <a href="https://www.jastmedia.com/about-jast-media/">About JAST</a>
+  </nav>
+  <a class="tel" href="tel:+18006515278">(800) 651-5278 &rarr;</a>
+  <span class="flags"><img src="assets/icons/flag-english.svg" alt="English"><img src="assets/icons/flag-spanish.svg" alt="Español"></span>
+  <span class="srch" aria-hidden="true"></span>
+  <button class="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  <a class="demo" href="https://www.jastmedia.com/demo/">Book a Demo</a>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="kick">The B2B Distributor Playbook</p>
+   <h1>Scale your business.<br><span>Keep your ERP.</span></h1>
+   <p class="lede"><strong class="sub">5 strategies to sell smarter, get found and scale online.</strong> From the agency that's connected <b>200+ distributors</b>.</p>
+   <div class="details">
+    <div><small>Presented by</small><strong>Brian Peterson</strong><p>CEO, JAST Media</p></div>
+    <div><small>Date</small><strong>December 22, 2026</strong></div>
+   </div>
+   <a class="dl" href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf" download>Download the Playbook <i>&rarr;</i></a>
+  </div>
+
+  <a class="pdf" href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf" download aria-label="Download the playbook PDF">
+   <div class="tags"><span>B2B Distributor Playbook</span><span>Keep your ERP</span></div>
+   <h2>Scale your business.<br><em>Keep your ERP.</em></h2>
+   <div class="cal"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>5 strategies to scale online.</div>
+   <p>From the agency that's connected 200+ distributors.</p>
+   <div class="ft"><img src="assets/logos/jast-media-logo.webp" alt="JAST Media"></div>
+  </a>
+ </div>
+</section>
+
+<section class="strat">
+ <div class="wrap">
+  <h3>Strategy that shapes what&rsquo;s next <span>from <b>Brian Peterson</b></span></h3>
+  <p class="intro">Explore Brian Peterson&rsquo;s perspective on growth strategy, market positioning, customer behavior, leadership, and the decisions that help construction brands compete more effectively.</p>
+  <div class="car">
+   <button class="arr l" aria-label="Previous">&#8249;</button>
+   <div class="track" id="track">
+    <a class="post" href="https://www.advancedhardwaresupply.com" target="_blank" rel="noopener"><img src="assets/case-studies/advanced-hardware-supply.png" alt="Advanced Hardware Supply website on laptop and phone"><div class="tx"><div class="client">Advanced Hardware Supply</div><div class="t">+29% online orders, year 2 vs year 1</div><div class="m"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>advancedhardwaresupply.com</div></div></a>
+    <a class="post" href="https://www.kraftsmancabinetry.com" target="_blank" rel="noopener"><img src="assets/case-studies/kraftsman-cabinetry.png" alt="Kraftsman Cabinetry website on devices"><div class="tx"><div class="client">Kraftsman Cabinetry</div><div class="t">24+ pricing structures, one storefront</div><div class="m"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>kraftsmancabinetry.com</div></div></a>
+    <a class="post" href="https://lagrinding.com" target="_blank" rel="noopener"><img src="assets/case-studies/la-grinding.png" alt="LA Grinding custom ordering workflow"><div class="tx"><div class="client">LA Grinding</div><div class="t">39,500+ orders through one workflow</div><div class="m"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>lagrinding.com</div></div></a>
+    <a class="post" href="https://www.wjgrosvenor.com" target="_blank" rel="noopener"><img src="assets/case-studies/wj-grosvenor.png" alt="W.J. Grosvenor website panels"><div class="tx"><div class="client">W.J. Grosvenor</div><div class="t">60.8% better average search position</div><div class="m"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>wjgrosvenor.com</div></div></a>
+    <a class="post" href="https://www.surface-edge.com" target="_blank" rel="noopener"><img src="assets/case-studies/surface-edge.png" alt="Surface Edge website on monitor and phone"><div class="tx"><div class="client">Surface Edge</div><div class="t">57.2% better sitewide search position</div><div class="m"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>surface-edge.com</div></div></a>
+    <a class="post" href="https://slccflooring.com" target="_blank" rel="noopener"><img src="assets/case-studies/slcc-flooring.png" alt="SLCC Flooring website on iMac"><div class="tx"><div class="client">SLCC Flooring</div><div class="t">300%+ reported monthly traffic growth</div><div class="m"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>slccflooring.com</div></div></a>
+    <a class="post" href="https://www.americanwhse.com" target="_blank" rel="noopener"><img src="assets/case-studies/american-warehouse.png" alt="American Warehouse website on devices"><div class="tx"><div class="client">American Warehouse</div><div class="t">301 website inquiries in a year</div><div class="m"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>americanwhse.com</div></div></a>
+   </div>
+   <button class="arr r" aria-label="Next">&#8250;</button>
+   <div class="dots" id="dots"></div>
+  </div>
+ </div>
+</section>
+
+<section class="toc">
+ <div class="wrap">
+  <h2>Inside this playbook</h2>
+  <p class="sub">Five plays, seven real distributor examples and one audit, all built from published JAST Media case studies.</p>
+  <ul><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=4"><i>&rarr;</i><b>The case for change</b><span>Why consumer ecommerce playbooks fail distributors</span><em>4</em></a></li><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=7"><i>&rarr;</i><b>The bridge strategy</b><span>Results, plus the stack behind every case study</span><em>7</em></a></li><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=10" class="pt"><i>&rarr;</i><b>Part 1 &middot; Sync what you already have</b><span>ERP stock, pricing and accounts online</span><em>10</em></a></li><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=18" class="pt"><i>&rarr;</i><b>Part 2 &middot; Price it like your reps do</b><span>Negotiated pricing, portals and job POs</span><em>18</em></a></li><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=24" class="pt"><i>&rarr;</i><b>Part 3 &middot; Kill the paperwork</b><span>Order workflows your team will actually use</span><em>24</em></a></li><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=29" class="pt"><i>&rarr;</i><b>Part 4 &middot; Get found first</b><span>Google, AI search and every branch</span><em>29</em></a></li><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=36" class="pt"><i>&rarr;</i><b>Part 5 &middot; Arm the channel</b><span>Sales assets, visualizers and 90-day plans</span><em>36</em></a></li><li><a href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=42"><i>&rarr;</i><b>The 15-point site audit</b><span>Score your own site in minutes</span><em>42</em></a></li></ul>
+  <div class="tb">
+   <div class="st"><strong>7</strong><span>real distributor<br>case studies</span></div>
+   <div class="st"><strong>15</strong><span>point site<br>audit</span></div>
+   <a class="go" href="assets/playbook/JAST_Media_Legacy_ERP_200_Distributors.pdf#page=10">Start with Part 1</a>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<section class="meet" id="meet">
+ <div class="wrap">
+  <div class="mt-l">
+   <div class="ph"><img src="assets/team/tiffany-bless.jpg" alt="Tiffany Bless, Vice President of Client Relations &amp; Marketing at JAST Media"></div>
+   <div class="mt-tx">
+    <small>JAST Media | Meet the team</small>
+    <h2>Tiffany Bless</h2>
+    <p class="role">Vice President of Client Relations &amp; Marketing<br>JAST Media</p>
+    <p>Questions about the playbook? Meet with our commercial team. Tiffany works with manufacturers, distributors and retailers to turn their questions into a clear plan for their materials brand, from website and eCommerce to full suite marketing services, retailer support, sales assets, integrations, order portals, social media, SEO, SEM and lead generation.</p>
+    <p>Pick a time on the calendar and book a 30-minute call.</p>
+    <a class="lin" href="https://www.linkedin.com/in/tiffany-bless-52047a77/" target="_blank" rel="noopener"><span>in</span>Connect with Tiffany on LinkedIn</a>
+   </div>
+  </div>
+  <div class="cal-card">
+   <h3>Choose a Time to Connect</h3>
+   <p>Select a date and time, enter your details, and confirm your meeting below.</p>
+   <iframe src="https://calendly.com/tiffany-bless/30min?embed_type=Inline&amp;hide_event_type_details=1&amp;hide_gdpr_banner=1&amp;background_color=ffffff&amp;text_color=0c1c39&amp;primary_color=007fc0" title="Book a call with Tiffany Bless"></iframe>
+   <p class="fb">Calendar not loading? <a href="https://calendly.com/tiffany-bless/30min" target="_blank" rel="noopener">Open Tiffany&rsquo;s booking calendar.</a></p>
+  </div>
+ </div>
+</section>
+
+<footer class="foot">
+ <div class="wrap">
+  <div class="grid">
+   <div>
+    <a class="logo" href="https://www.jastmedia.com/"><img src="assets/logos/jast-media-logo-white.webp" alt="JAST Media"></a>
+    <a class="phone" href="tel:+18006515278"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>800.651.5278</a>
+    <p class="hrs">Monday - Friday:<br>7:00am - 5:00pm PST</p>
+    <div class="soc">
+     <a href="https://www.instagram.com/jastmedia/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.06C4.3 2.2 2.2 4.3 2.06 7.9 2 9 2 9.3 2 12s0 3 .06 4.1c.15 3.6 2.24 5.7 5.84 5.84C9 22 9.3 22 12 22s3 0 4.1-.06c3.6-.15 5.7-2.24 5.84-5.84C22 15 22 14.7 22 12s0-3-.06-4.1C21.8 4.3 19.7 2.2 16.1 2.06 15 2 14.7 2 12 2z"/></svg></a>
+     <a href="https://www.facebook.com/JASTMedia/" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.2c0-.8.5-1.2 1.2-1.2H17V2h-2.7C11.6 2 11 4 11 5.6V8H9v3h2v11h3V11h2.6L17 8z"/></svg></a>
+     <a href="https://www.linkedin.com/company/jast-media" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.79 2.66 4.79 6.12V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a>
+    </div>
+    <address>25030 SW Parkway Ave #300<br>Wilsonville, OR 97070</address>
+    <address>Edificio 5 de Febrero - 2do piso<br>5 de Febrero, C. Valentín Gómez Farías 550<br>Esq. 23000 La Paz, B.C.S., México</address>
+   </div>
+   <div>
+    <h5>Who We Serve</h5>
+    <ul>
+     <li class="w"><span>Construction Materials Brands</span>
+      <ul><li><a href="https://www.jastmedia.com/manufacturers/">Manufacturers</a></li><li><a href="https://www.jastmedia.com/distributors/">Distributors</a></li><li><a href="https://www.jastmedia.com/retailers-dealers/">Retailers &amp; Dealers</a></li></ul></li>
+     <li><a href="https://www.jastmedia.com/developers-construction-services/">Developers &amp; Construction Services</a></li>
+     <li><a href="https://www.jastmedia.com/tech-rd-companies/">Tech + R&amp;D Companies</a></li>
+     <li><a href="https://www.jastmedia.com/lifestyle-brands/">Lifestyle Brands</a></li>
+    </ul>
+   </div>
+   <div>
+    <h5>What We Build</h5>
+    <ul>
+     <li class="w"><span>Award-Winning Websites</span>
+      <ul><li><a href="https://www.jastmedia.com/websites/">Custom Designed Websites</a></li><li><a href="https://www.jastmedia.com/websites/ecommerce/">E-Commerce + Online Ordering</a></li></ul></li>
+     <li class="w"><span>Retailer Support</span>
+      <ul><li><a href="https://www.jastmedia.com/floor-displays-by-jast-media/">Floor Displays</a></li><li><a href="https://www.jastmedia.com/dealer-co-op-programs-by-jast-media/">Dealer Co-op Programs</a></li><li><a href="https://www.jastmedia.com/dropship-order-management/">Dropship Order Management</a></li><li><a href="https://www.jastmedia.com/custom-pricing-programs/">Custom Pricing Programs</a></li></ul></li>
+     <li><a href="https://www.jastmedia.com/integrations/">Integrations</a></li>
+     <li><a href="https://www.jastmedia.com/sales-assets/#product-catalogs">Product Catalogs</a></li>
+     <li><a href="https://www.jastmedia.com/sales-assets/#product-calculator">Product Calculators</a></li>
+     <li><a href="https://www.jastmedia.com/email-sms-social-media-marketing/">Full Suite Marketing</a></li>
+    </ul>
+   </div>
+   <div>
+    <h5>About JAST</h5>
+    <ul>
+     <li><a href="https://www.jastmedia.com/about-jast-media/">About Us</a></li>
+     <li><a href="https://www.jastmedia.com/conferences-events/">Conferences &amp; Events</a></li>
+     <li><a href="https://www.jastmedia.com/industry-insights/">Industry Insight</a></li>
+     <li><a href="https://www.jastmedia.com/case-studies/">Results &amp; Case Studies</a></li>
+    </ul>
+    <a class="btn" href="https://www.jastmedia.com/contact-us/">Contact Us</a>
+    <a class="btn" href="https://www.jastmedia.com/demo/">Schedule a Free Consultation</a>
+    <a class="btn" href="https://www.jastmedia.com/refer-a-friend/">Refer a Friend</a>
+   </div>
+  </div>
+  <div class="bot">
+   <p>Copyright © 2026 JAST Media. All Rights Reserved &nbsp;|&nbsp; <a href="https://www.jastmedia.com/terms-and-conditions/">Terms &amp; Conditions</a> &nbsp;|&nbsp; <a href="https://www.jastmedia.com/cookie-policy/">Cookie Policy</a> &nbsp;|&nbsp; <a href="https://www.jastmedia.com/">Do Not Sell or Share My Personal Information</a></p>
+   <p class="pw">Site Powered By: <img src="assets/logos/jast-media-logo-white.webp" alt="JAST Media"></p>
+  </div>
+ </div>
+</footer>
+
+<script>
+(() => {
+  const t = document.getElementById('track'), dots = document.getElementById('dots');
+  const cards = [...t.children];
+  cards.forEach((c, i) => {
+    const b = document.createElement('button');
+    b.setAttribute('aria-label', 'Go to example ' + (i + 1));
+    b.onclick = () => t.scrollTo({left: c.offsetLeft - t.offsetLeft, behavior: 'smooth'});
+    dots.appendChild(b);
+  });
+  const step = () => cards[0].getBoundingClientRect().width;
+  document.querySelector('.arr.l').onclick = () => t.scrollBy({left: -step(), behavior: 'smooth'});
+  document.querySelector('.arr.r').onclick = () => t.scrollBy({left: step(), behavior: 'smooth'});
+  const sync = () => {
+    const i = Math.round(t.scrollLeft / step());
+    [...dots.children].forEach((d, k) => d.classList.toggle('on', k === i));
+  };
+  t.addEventListener('scroll', sync, {passive: true});
+  sync();
+})();
+</script>
+</body>
+</html>
