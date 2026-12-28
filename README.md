@@ -2,6 +2,8 @@
 
 **Live page:** https://jast-b2b-playbook.vercel.app
 
+**Based on:** https://www.jastmedia.com/steal-my-ai-cheat-sheet/. This page follows a similar structure, so you can reuse it as a starting point to save time.
+
 Please build this page on jastmedia.com exactly as it looks on the live page, on desktop and mobile.
 
 ## What is here
